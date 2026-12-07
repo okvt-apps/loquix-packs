@@ -1,0 +1,38 @@
+{
+  "fr": {
+    "version": "1.0.1",
+    "url": "https://github.com/okvt-apps/loquix-packs/releases/download/pack-fr-1.0.1/fr-1.0.1.zip",
+    "sha256": "2c2af98243ca44a84284fb15d1e10b2c4c29161f04483fd318567daf774a8968",
+    "size": 1429183
+  },
+  "en": {
+    "version": "1.0.1",
+    "url": "https://github.com/okvt-apps/loquix-packs/releases/download/pack-en-1.0.1/en-1.0.1.zip",
+    "sha256": "cd796ae975ce101b935f42fb0f4ae43ff54c882531a78f684945ff8a7e05a7cb",
+    "size": 3479718
+  },
+  "de": {
+    "version": "1.0.2",
+    "url": "https://github.com/okvt-apps/loquix-packs/releases/download/pack-de-1.0.2/de-1.0.2.zip",
+    "sha256": "d7e4e876dc5cf2a5a2d52d54f5c5f204aff652ec6e2ae8d72f544fb477fecac0",
+    "size": 3651935
+  },
+  "es": {
+    "version": "1.0.1",
+    "url": "https://github.com/okvt-apps/loquix-packs/releases/download/pack-es-1.0.1/es-1.0.1.zip",
+    "sha256": "c2d5baa356cf8c9185cc8aa87cdc504773f4377b580d7bb27befffaa70f671ac",
+    "size": 1380631
+  },
+  "it": {
+    "version": "1.0.1",
+    "url": "https://github.com/okvt-apps/loquix-packs/releases/download/pack-it-1.0.1/it-1.0.1.zip",
+    "sha256": "131d567992e0468c618f3b2e1dd11278e7a15584330ac3cf46a5e092785ecbb4",
+    "size": 3612315
+  },
+  "vi": {
+    "version": "1.0.1",
+    "url": "https://github.com/okvt-apps/loquix-packs/releases/download/pack-vi-1.0.1/vi-1.0.1.zip",
+    "sha256": "cce832b87a7121d02f62efb4d358cdebe505227eb6cd518ac1453e3aa45b4df1",
+    "size": 7491507
+  }
+}
